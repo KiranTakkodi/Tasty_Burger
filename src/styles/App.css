@@ -1,0 +1,54 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    padding-top: 50px;
+}
+/* Card */
+.burger-card {
+  transition: all 0.3s ease;
+}
+
+/* Image */
+.burger-img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Shrink image on hover */
+.burger-card:hover .burger-img {
+  transform: scale(0.9);
+}
+
+/* Add to Cart button (hidden by default) */
+.add-cart-btn {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+/* Show button below image on hover */
+.burger-card:hover .add-cart-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+
+
+
+
+/* paralex */
+.parallax {
+  background-image: url("../Food_Assets/assets/parallax/bg.jpg");
+  min-height: 100vh;
+
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
